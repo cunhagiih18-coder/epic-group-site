@@ -293,7 +293,7 @@ button.vid-frame:hover .play{transform:scale(1.1)}
 
 /* responsivo */
 @media(max-width:1024px){
- .nav-links,.nav-cta{display:none}.menu-btn{display:inline-flex}.nav{padding:8px 8px 8px 20px}
+ .nav-links,.nav-cta{display:none}.menu-btn{display:inline-flex;font-size:0;gap:0;width:50px;height:50px;padding:0;justify-content:center}.menu-btn svg{width:20px;height:15px}.nav{padding:8px 8px 8px 20px}
  .why-head,.lucro,.exp-grid{grid-template-columns:1fr;gap:28px}
  .exp-grid{gap:40px}
  .why-grid{grid-template-columns:1fr 1fr}
@@ -306,8 +306,8 @@ button.vid-frame:hover .play{transform:scale(1.1)}
  .wrap{padding:0 20px}
  .h2 br{display:none}
  .nav{top:10px;width:calc(100% - 20px)}.nav .logo{width:108px}
- .hero{display:flex;align-items:flex-end;min-height:100svh;background:var(--bg)}
- .hero-in{padding-top:130px;padding-bottom:56px}
+ .hero{display:flex;align-items:center;min-height:100svh;background:var(--bg)}
+ .hero-in{padding-top:100px;padding-bottom:110px}
  .hero h1{font-size:clamp(28px,8.4vw,36px);white-space:normal}.hero p{font-size:16px}
  .hero-media{inset:0;background-position:62% 40%;animation:none}
  .hero-shade{background:rgba(21,24,15,.76)}.scroll-cue,.hero-grid{display:none}
@@ -354,7 +354,7 @@ button.vid-frame:hover .play{transform:scale(1.1)}
     <a href="#contato">Contato</a>
   </nav>
   <a class="btn nav-cta" href="#contato">Fale com um executivo</a>
-  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mnav">Menu <svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M0 1h16M0 6h16M0 11h16" stroke="currentColor" stroke-width="1.8"/></svg></button>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Abrir menu">Menu <svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M0 1h16M0 6h16M0 11h16" stroke="currentColor" stroke-width="1.8"/></svg></button>
 </header>
 
 <div class="mnav" id="mnav" role="dialog" aria-modal="true" aria-label="Menu">
